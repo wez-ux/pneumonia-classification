@@ -13,7 +13,7 @@ Modèle de classification binaire (NORMAL/PNEUMONIA) utilisant:
 
 1. Cloner le repository:
 ```bash
-git clone https://github.com/votre-username/pneumonia-classification.git
+git clone https://github.com/wez-ux/pneumonia-classification.git
 cd pneumonia-classification
 
 ## Installer les dépendances
@@ -27,3 +27,9 @@ jupyter notebook pneumonia_classification.ipynb
 
 ## Application Web
 streamlit run app.py
+
+
+or push an existing repository from the command line
+git remote add origin https://github.com/wez-ux/pneumonia-classification.git
+git branch -M main
+git push -u origin main
